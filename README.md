@@ -42,7 +42,7 @@
 - [ ] Прикрепите к файлу README.md скриншот systemctl status prometheus, где будет написано: prometheus.service — Prometheus Service Netology Lesson 9.4 — [Ваши ФИО]
 
 ---
-
+![Скриншот](https://github.com/valdemar-2502/Prometheus-Homework/blob/main/prometheus.png)
 ### Задание 2
 Установите Node Exporter.
 
@@ -56,7 +56,7 @@
 - [ ] Прикрепите к файлу README.md скриншот systemctl status node-exporter, где будет написано: node-exporter.service — Node Exporter Netology Lesson 9.4 — [Ваши ФИО]
 
 ---
-
+![Скриншот](https://github.com/valdemar-2502/Prometheus-Homework/blob/main/node-exporter.png)
 ### Задание 3
 Подключите Node Exporter к серверу Prometheus.
 
@@ -69,7 +69,9 @@
 #### Требования к результату
 - [ ] Прикрепите к файлу README.md скриншот конфигурации из интерфейса Prometheus вкладки Status > Configuration
 - [ ] Прикрепите к файлу README.md скриншот из интерфейса Prometheus вкладки Status > Targets, чтобы было видно минимум два эндпоинта
-
+--
+![Скриншот](https://github.com/valdemar-2502/Prometheus-Homework/blob/main/prometheus_configuration.png)
+![Скриншот](https://github.com/valdemar-2502/Prometheus-Homework/blob/main/prometheus_target.png)
 ---
 ## Дополнительные задания со звёздочкой*
 Эти задания дополнительные. Их можно не выполнять. Это не повлияет на зачёт. Вы можете их выполнить, если хотите глубже разобраться в материале.
